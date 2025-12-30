@@ -1,0 +1,26 @@
+
+# Python and Environment
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# OS specific
+.DS_Store
+.idea/
+.vscode/
+
+# Large Files and Datasets
+archive.zip
+data_real/
+data/
+models/
+*.pth
+*.onnx
+
+# Artifacts
+dataset_sample_table.md
+dataset_sample.csv
+detection_result_slide.png
+presentation_metrics.md

@@ -1,0 +1,11 @@
+torch
+torchvision
+opencv-python
+fastapi
+uvicorn
+scikit-learn
+numpy
+Pillow
+streamlit
+pandas
+onnxruntime
